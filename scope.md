@@ -1,6 +1,10 @@
 Scope: my own home LAN, 192.168.31.0/24, scanned from a Kali VirtualBox guest in bridged mode.
-Outbound only. No router settings changed.
-Known blind spots: To be identified during scanning.
-Full 65535-port router scan exceeded available time and was interrupted. Top 1000 ports were scanned instead using -T4. Interrupted output retained as 99-router-full-partial.
-
+Testing was initiated from the Kali VM on the local LAN. No inbound/WAN exposure testing was performed. No router settings were changed.
+Known limitations:
+- Router administrator access was unavailable.
+- Full 65,535-port scan was interrupted; top 1,000 TCP ports were assessed.
+- Personal devices were scanned on the top 100 TCP ports only.
+- WAN exposure and port forwarding were not tested.
+- Purpose and authentication requirements of unidentified router services remain unconfirmed.
+- The exact router model is unknown.
 
